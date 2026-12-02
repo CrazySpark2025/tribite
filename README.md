@@ -15,3 +15,5 @@ TriBite helps you make smarter everyday food choices with instant Red / Yellow /
 - **Bug Reports / Feedback**: Please open an issue in this repository: [GitHub Issues](https://github.com/CrazySpark2025/tribite/issues)
 
 > *Disclaimer: TriBite provides general nutrition estimates and wellness insights for informational purposes only and does not constitute medical diagnosis or treatment.*
+
+- **Contact Email**: [sparkzhang2025@outlook.com](mailto:sparkzhang2025@outlook.com)

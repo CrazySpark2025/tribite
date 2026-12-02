@@ -12,3 +12,5 @@ By downloading or using TriBite, you agree to the following terms:
    - You can manage, switch plans, or cancel anytime in **iPhone Settings -> Apple ID -> Subscriptions** or via **Manage Plan** inside TriBite's Profile tab.
 3. **Refunds**: All billing and refunds are handled exclusively by Apple via [reportaproblem.apple.com](https://reportaproblem.apple.com).
 4. **Support**: Need help? Visit [https://github.com/CrazySpark2025/tribite/issues](https://github.com/CrazySpark2025/tribite/issues).
+
+- **Contact Email**: [sparkzhang2025@outlook.com](mailto:sparkzhang2025@outlook.com)

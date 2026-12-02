@@ -19,3 +19,5 @@ TriBite respects your privacy and is designed from the ground up with **on-devic
 2. **本地存储**：饮食账本、本地缩略图和偏好设置均保存在您自己的 iPhone 设备本地，您可随时在「健康档案」中一键清空。
 3. **Apple 健康数据**：步数与体重仅在您授权后于本机读取展示，绝不上传至任何外部服务器。
 4. **非医疗声明**：本应用仅提供日常饮食营养估算参考，不构成任何医疗诊断或治疗建议。
+
+- **Contact Email**: [sparkzhang2025@outlook.com](mailto:sparkzhang2025@outlook.com)
