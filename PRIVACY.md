@@ -4,7 +4,7 @@ _Last Updated: December 2026_
 
 TriBite respects your privacy and is designed from the ground up with **on-device storage**:
 
-1. **Photo & Text Analysis**: When you scan a meal, restaurant menu, nutrition label, or submit a meal description, the compressed image or text—along with your selected dietary preferences—is transmitted over HTTPS to our AI analysis proxy solely to generate your instant nutrition verdict. **Photos are immediately discarded after processing and are never stored on our servers or used for model training.**
+1. **Photo & Text Analysis**: When you scan a meal, restaurant menu, nutrition label, or submit a meal description, the compressed image or text—along with your selected dietary preferences—is transmitted over HTTPS to a third-party cloud AI vision service solely to generate your instant nutrition verdict. **Photos are immediately discarded after processing and are never stored on our servers or used for model training.**
 2. **Local Storage**: Your food logs, nutrition history, local food thumbnails, and personal preferences remain stored locally on your device. You can erase all local data at any time inside **Profile -> Erase All Local Food Data**.
 3. **Apple Health (HealthKit)**: If you choose to connect Apple Health, TriBite reads your daily step count and body weight strictly on-device to personalize your daily dashboard. HealthKit data is never uploaded, sold, or shared with third parties.
 4. **Subscriptions & Payments**: All purchases and subscriptions are processed directly by Apple through the App Store. TriBite does not collect or store your payment card details.
